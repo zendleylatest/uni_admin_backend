@@ -12,6 +12,7 @@ const notificationRouter = require("./routes/notificationRoutes");
 const appPromoRouter = require("./routes/appPromoRoutes");
 const adminPromoRouter = require("./routes/adminPromoRoutes");
 const chatRouter = require("./routes/chatRoutes");
+const counterRouter = require("./routes/counterRoutes");
 const appRegistryRouter = require("./routes/appRegistryRoutes");
 const { ensureFirebaseAdmin } = require("./utils/firebaseAdminInit");
 
@@ -52,6 +53,8 @@ const corsOptions = {
   optionsSuccessStatus: 204,
 };
 
+// Public counter (own open CORS, no auth)
+app.use("/api", counterRouter);
 app.use("/uploads", express.static("uploads"));
 app.use(
   cors(corsOptions)

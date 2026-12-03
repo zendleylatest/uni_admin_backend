@@ -29,6 +29,10 @@ const FIREBASE_PROJECTS = {
     serviceAccountPath: path.resolve(process.cwd(), "firebase-service-account-project3.json"),
   },
 
+  "mathsprint-7366": {
+    serviceAccountPath: path.resolve(process.cwd(), "firebase-service-account-project4.json"),
+  },
+
   // To add another project in future:
   //   1. Drop firebase-service-account-<name>.json in the backend root.
   //   2. Add an entry here with the Firebase project ID as the key.
